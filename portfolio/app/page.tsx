@@ -1,4 +1,5 @@
 import HeroSection from '@/components/hero_section/HeroSection';
+import AIAssistant from '@/components/ai_assistant/AIAssistant';
 
 export default function Home() {
   return (
@@ -238,6 +239,7 @@ export default function Home() {
           </p>
         </div>
       </footer>
+      <AIAssistant />
     </main>
   );
 }
