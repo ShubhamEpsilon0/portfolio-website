@@ -11,22 +11,22 @@ const AboutTerminal = () => {
 
   const command = "whoami";
   
-  const fullOutput = `Name: Shubham Nigam
-Role: Software Engineer
+  const fullOutput = `> LOAD: shubham.nigam.profile
+
+[OK] Core Systems Online
+[OK] Brain: Processing 
+[OK] Coffee: 98%
 
 Summary:
-I am a dedicated software engineer with 5+ years of experience spanning across Frontend, Backend, and Systems domains. 
+Building robust infrastructure and scalable software at peak velocity. Fluent in taking complex system barriers and converting them into seamless user experiences.
 
-My expertise lies in architecting robust systems, building scalable infrastructure, and crafting highly performant user interfaces. I bridge the gap between complex system architecture and intuitive front-end design to deliver high-quality digital products.
+Focus:
+> Systems Architecture
+> High-performance UI
+> Distributed Systems
+> AI API Integrations
 
-Technologies & Focus:
-• Systems Architecture
-• Distributed Systems
-• Web Infrastructure
-• React / Next.js
-• High-performance UI
-
-Status: Always ready to build the next big thing.`;
+Location: ~/; Earth.`;
 
   useEffect(() => {
     // Step 1: Type the command

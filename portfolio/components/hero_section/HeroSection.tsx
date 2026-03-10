@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import AboutTerminal from '@/components/hero_section/AboutTerminal';
 import styles from './HeroSection.module.css';
 
 const HeroSection = () => {
@@ -10,12 +11,24 @@ const HeroSection = () => {
                 <div className={styles.textColumn}>
                     <div className={styles.experienceBadge}>
                         <span className={styles.statusDot}></span>
-                        5+ Years Experience
+                        5 Years Experience
                     </div>
                     
-                    <h1 className={styles.title}>
-                        Hi, I'm Shubham Nigam. <br />
-                    </h1>
+                    <div className={styles.titleFlex}>
+                        <span className={styles.profileInline}>
+                            <Image 
+                                src="/profile-photo.png"
+                                alt="Shubham Nigam"
+                                width={120}
+                                height={120}
+                                className={styles.profileImage}
+                            />
+                        </span>
+                        <h1 className={styles.title}>
+                            Hi, I'm <br /> 
+                            Shubham Nigam
+                        </h1>
+                    </div>
                     
                     <div className={styles.domains}>
                         <span className={styles.domainItem}>Frontend</span>
@@ -29,10 +42,10 @@ const HeroSection = () => {
                     </p>
 
                     <div className={styles.buttonGroup}>
-                        <a href="/projects" className={styles.primaryBtn}>
+                        <a href="/#projects" className={styles.primaryBtn}>
                             View Projects
                         </a>
-                        <a href="/contact" className={styles.secondaryBtn}>
+                        <a href="/#contact" className={styles.secondaryBtn}>
                             Contact Me
                         </a>
                     </div>
@@ -51,16 +64,7 @@ const HeroSection = () => {
                 </div>
 
                 <div className={styles.imageColumn}>
-                    <div className={styles.imageContainer}>
-                        <Image 
-                            src="/systems-abstract.png"
-                            alt="Abstract representation of systems architecture and full stack engineering"
-                            width={600}
-                            height={600}
-                            className={styles.heroImage}
-                            priority
-                        />
-                    </div>
+                    <AboutTerminal />
                 </div>
             </div>
         </section>
