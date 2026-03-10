@@ -1,0 +1,89 @@
+.viewerContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageMode {
+  width: 90vw;
+  height: calc(100vh - 140px); /* Leave room at top/bottom */
+  min-height: 500px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  background: #1a1a1a;
+  overflow: hidden;
+}
+
+.modalMode {
+  height: 100%;
+  border: none;
+  border-radius: 0;
+}
+
+.pdfFrame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.downloadOverlay {
+  position: absolute;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+/* Let the button catch clicks when it's shown */
+.viewerContainer:hover .downloadOverlay,
+.downloadOverlay:hover,
+.downloadOverlay:focus-within {
+  opacity: 1;
+}
+
+.downloadBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #bd93f9; /* Dracula Purple */
+  color: #282a36; /* Background */
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 99px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6), 0 0 30px rgba(189, 147, 249, 0.4);
+  transition: all 0.2s ease;
+  pointer-events: auto; /* Clickable */
+}
+
+.downloadBtn:hover {
+  background: #ff79c6; /* Dracula Pink */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 121, 198, 0.5);
+}
+
+.fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #f8f8f2;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.downloadFallback {
+  color: #8be9fd;
+  text-decoration: underline;
+}
