@@ -45,9 +45,9 @@ const HeroSection = () => {
                         <a href="/#projects" className={styles.primaryBtn}>
                             View Projects
                         </a>
-                        <a href="/#contact" className={styles.secondaryBtn}>
+                        {/* <a href="/#contact" className={styles.secondaryBtn}>
                             Contact Me
-                        </a>
+                        </a> */}
                     </div>
 
                     <div className={styles.socialLinks}>

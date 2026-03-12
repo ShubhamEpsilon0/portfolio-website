@@ -53,7 +53,7 @@ const AIAssistant = () => {
       {/* Floating Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 transform hover:scale-110 active:scale-95 ${
+        className={`cursor-pointer w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 transform hover:scale-110 active:scale-95 ${
           isOpen ? 'bg-[#ff5555] rotate-90' : 'bg-[#bd93f9] hover:bg-[#ff79c6]'
         }`}
         title="Ask AI Assistant"
@@ -108,7 +108,7 @@ const AIAssistant = () => {
               <button
                 key={q}
                 onClick={() => handleSend(q)}
-                className="text-[11px] px-3 py-1.5 bg-[rgba(139,233,253,0.1)] text-[#8be9fd] border border-[rgba(139,233,253,0.2)] rounded-lg hover:bg-[rgba(139,233,253,0.2)] transition-colors text-left"
+                className="cursor-pointer text-[11px] px-3 py-1.5 bg-[rgba(139,233,253,0.1)] text-[#8be9fd] border border-[rgba(139,233,253,0.2)] rounded-lg hover:bg-[rgba(139,233,253,0.2)] transition-colors text-left"
               >
                 {q}
               </button>
@@ -127,7 +127,7 @@ const AIAssistant = () => {
             />
             <button
               onClick={() => handleSend(inputValue)}
-              className="bg-[#bd93f9] text-[#282a36] p-2 rounded-xl hover:bg-[#ff79c6] transition-colors"
+              className="cursor-pointer bg-[#bd93f9] text-[#282a36] p-2 rounded-xl hover:bg-[#ff79c6] transition-colors"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>

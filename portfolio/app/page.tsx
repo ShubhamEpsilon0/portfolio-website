@@ -39,10 +39,11 @@ export default function Home() {
               
               <div className="space-y-8">
                 {[
-                  { category: 'Languages', skills: ['C++', 'Python', 'TypeScript', 'JavaScript'] },
-                  { category: 'Web & Frontend', skills: ['React', 'Next.js', 'Tailwind CSS'] },
-                  { category: 'Backend & Data', skills: ['Node.js', 'PostgreSQL', 'MongoDB', 'Redis'] },
-                  { category: 'Systems & Infra', skills: ['Docker', 'AWS', 'WebSockets', 'QUIC', 'Linux Kernel', 'Distributed Systems'] }
+                  { category: 'Languages', skills: ['C++', 'Python', 'TypeScript', 'JavaScript', 'Java'] },
+                  { category: 'Frameworks', skills: ['React-Native','React','Next.js','Node.js'] },
+                  { category: 'Databases', skills: ['PostgreSQL', 'MongoDB', 'Redis'] },
+                  { category: 'Systems & Infra', skills: ['Docker', 'AWS', 'Linux Kernel', 'Distributed Systems'] },
+                  { category: 'AI Engineering', skills: ['LLM Integration (AWS Bedrock)', 'RAG',  'Vector Search','Context Engineering',] }
                 ].map((bucket) => (
                   <div key={bucket.category}>
                     <h4 className="text-[#8be9fd] text-xs font-mono uppercase tracking-wider mb-3 opacity-80">{bucket.category}</h4>
@@ -150,6 +151,26 @@ export default function Home() {
               },
               {
                 title: 'TnC Digest',
+                description: 'A Chrome extension that summarizes complex privacy policies and terms of service using NLP.',
+                image: '/projects/tnc-digest.png',
+                github: 'https://github.com/ShubhamNigam/tnc-digest',
+                tags: ['JavaScript', 'NLP', 'Chrome API']
+              },{
+                title: 'Tally Edge1',
+                description: 'Full-stack API gateway system used by millions. Focused on high-performance protocol translation and security.',
+                image: '/projects/tally-edge.png',
+                github: 'https://github.com/ShubhamNigam/tally-edge',
+                tags: ['C++', 'Systems', 'Next.js']
+              },
+              {
+                title: 'ASU Kernel Autograder1',
+                description: 'Automated grading infrastructure for kernel module projects, reducing grading effort by days across semesters.',
+                image: '/projects/asu-autograder.png',
+                github: 'https://github.com/ShubhamNigam/kernel-autograder',
+                tags: ['Python', 'Linux', 'GradeShell']
+              },
+              {
+                title: 'TnC Digest1',
                 description: 'A Chrome extension that summarizes complex privacy policies and terms of service using NLP.',
                 image: '/projects/tnc-digest.png',
                 github: 'https://github.com/ShubhamNigam/tnc-digest',
